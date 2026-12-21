@@ -1,4 +1,4 @@
-"""Train unsupervised anomaly detectors using normal observations only."""
+""Train unsupervised anomaly detectors using normal observations only.""
 from pathlib import Path
 import argparse
 import joblib

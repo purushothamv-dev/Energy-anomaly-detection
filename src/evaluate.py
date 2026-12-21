@@ -1,4 +1,4 @@
-"""Evaluate detection output against labels for the supplied labelled sample."""
+""Evaluate detection output against labels for the supplied labelled sample.""
 from pathlib import Path
 import argparse
 import json

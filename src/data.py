@@ -1,4 +1,4 @@
-"""Data loading and validation."""
+"""Data loading and validation.""
 from pathlib import Path
 import pandas as pd
 

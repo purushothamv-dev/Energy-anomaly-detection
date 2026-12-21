@@ -1,4 +1,4 @@
-"""Score new energy observations using a trained detector."""
+"""Score new energy observations using a trained detector.""
 from pathlib import Path
 import argparse
 import joblib

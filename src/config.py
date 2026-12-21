@@ -4,5 +4,5 @@ FEATURES = [
     "is_weekend", "hour", "day_of_week"
 ]
 TARGET = "is_anomaly"
-RANDOM_STATE = 41
+RANDOM_STATE = 42
 CONTAMINATION = 0.045

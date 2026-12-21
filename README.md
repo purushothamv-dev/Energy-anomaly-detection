@@ -1,4 +1,4 @@
-# Project 010 — Smart Energy Consumption Anomaly Detection
+# Smart Energy Consumption Anomaly Detection
 
 An end-to-end machine learning project that identifies unusual electricity-consumption patterns in a commercial building. It uses an **Isolation Forest** trained only on normal training observations, then scores new hourly readings.
 
@@ -20,7 +20,7 @@ Unexpected energy spikes, abnormal overnight usage, and sudden consumption drops
 ## Repository structure
 
 ```text
-Project-010-Energy-Anomaly-Detection/
+Energy-Anomaly-Detection/
 ├── data/
 │   └── energy_consumption.csv
 ├── models/                 # trained model generated locally

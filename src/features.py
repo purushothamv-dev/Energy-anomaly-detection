@@ -1,4 +1,4 @@
-"""Feature preparation."""
+""Feature preparation.""
 import pandas as pd
 from .config import FEATURES
 

@@ -1,0 +1,5 @@
+Project 010 | Smart Energy Consumption Anomaly Detection
+Type: Machine Learning / Unsupervised Anomaly Detection
+Model: Isolation Forest
+Dataset: 2,400 synthetic hourly observations
+Seed: 20261221
